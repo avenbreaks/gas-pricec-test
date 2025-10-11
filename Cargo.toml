@@ -16,3 +16,11 @@ ethers = "2.0.14"
 [[bin]]
 name = "test_transactions"
 path = "src/bin/test_transactions.rs"
+
+[[bin]]
+name = "spam_test"
+path = "src/bin/spam_test.rs"
+
+[[bin]]
+name = "spam_monitor"
+path = "src/bin/spam_monitor.rs"
