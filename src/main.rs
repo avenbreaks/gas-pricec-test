@@ -28,6 +28,7 @@ struct GasPriceResult {
 // Struct untuk fee calculation
 #[derive(Debug)]
 struct TransactionFee {
+	#[allow(dead_code)]
     wei: BigInt,
     oxt: f64,
 }
